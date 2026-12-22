@@ -40,10 +40,10 @@ An agent does good work when the plan says what done means, when the rules of th
 
 The templates work on their own. With featureloom the team keeps the plans, their order and the role prompts in one place, and each agent takes its plan over MCP.
 
-- A role prompt saved in featureloom becomes a console command, such as `featureloom tester`. With a plan key, such as `featureloom tester SHOP-14`, the console gets the prompt and the whole plan together. Every new organization has the prompts Realizer and Planner, and the files in roles are a starting point for your own. See [Role prompts: your team’s process as console commands](https://featureloom.com/en/tutorials/role-prompts-your-teams-process-as-console-commands/).
+- A role prompt saved in featureloom becomes a console command, such as `featureloom tester`. With a plan key, such as `featureloom tester SHOP-14`, the console gets the prompt and the whole plan together. Every new organization has the prompts Realizer and Planner, and the files in roles are a starting point for your own. See [Prompts for consoles: your team’s process as commands](https://featureloom.com/en/tutorials/role-prompts-your-teams-process-as-console-commands/).
 - The team sets the order of the plans, and an agent asks for the next one. See [Epics and Order: what to take first](https://featureloom.com/en/tutorials/epics-and-order-what-to-take-first/).
 - The agent reports back, and the decision to accept the work stays with a person. See [Acceptance: Do not accept and the agent’s rework](https://featureloom.com/en/tutorials/acceptance-do-not-accept-and-the-agents-rework/).
-- Some MCP clients, such as Claude Code, the Claude app, Codex or Cursor, connect with a button or a connect command from the app. See [mcp/README.md](mcp/README.md) and the [tutorials](https://featureloom.com/en/tutorials/).
+- Some MCP clients, such as Claude Code, the Claude app, Codex or Grok Build, connect with a button or a connect command from the app. See [mcp/README.md](mcp/README.md) and the [tutorials](https://featureloom.com/en/tutorials/).
 
 ## Questions and corrections
 
